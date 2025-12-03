@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2025 shizhf999
+Copyright (c) 2025 [Author Names / Institution]
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,3 +19,36 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+
+DATA LICENSE NOTICE:
+
+This repository contains code to process publicly available datasets from:
+
+1. Global Burden of Disease (GBD) 2023
+   - Source: Institute for Health Metrics and Evaluation (IHME)
+   - License: Open Data Commons Attribution License (ODC-By)
+   - URL: http://ghdx.healthdata.org/gbd-2023
+
+2. FAO Food Balance Sheets (FBS) 2023
+   - Source: Food and Agriculture Organization of the United Nations
+   - License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+   - URL: https://www.fao.org/faostat/en/#data/FBS
+
+3. FAO Cost and Affordability of a Healthy Diet (CAHD) 2021
+   - Source: Food and Agriculture Organization of the United Nations
+   - License: CC BY 4.0
+   - URL: https://www.fao.org/faostat/en/#data/CAHD
+
+4. Life Cycle Assessment Data (Poore & Nemecek 2018)
+   - Source: Science 360(6392):987-992
+   - License: As specified in original publication
+   - URL: https://doi.org/10.1126/science.aaq0216
+
+5. USDA FoodData Central
+   - Source: U.S. Department of Agriculture
+   - License: Public Domain
+   - URL: https://fdc.nal.usda.gov/
+
+Users must comply with the original data licenses when using this software.

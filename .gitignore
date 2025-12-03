@@ -1,0 +1,106 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Data files (too large for GitHub)
+data/raw/*.csv
+data/raw/*.xlsx
+data/raw/*.xls
+data/raw/*.zip
+data/processed/*.csv
+!data/raw/README.md
+!data/processed/README.md
+
+# Sample data (included for demonstration)
+!data/sample/*.csv
+!data/sample/README.md
+
+# Results - excluded until publication
+results/figures/*.png
+results/figures/*.tiff
+results/figures/*.pdf
+results/figures/*.eps
+results/tables/*.csv
+results/tables/*.xlsx
+!results/figures/README.md
+!results/tables/README.md
+results/**/*.csv
+results/**/*.tiff
+results/**/*.eps
+# But keep these for GitHub preview
+!results/figures/*.png
+!results/tables/supplementary_table_s*.csv
+!results/graphical_abstract.png
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+*.cache
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Documentation builds
+docs/_build/
+docs/_static/
+docs/_templates/
+
+# Model outputs (intermediate files)
+results/intermediate/
+results/validation/monte_carlo_*_iter.csv
+results/validation/sensitivity_*_pct.csv
+
+# Large binary files
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+
+# Specific to this project
+data/crosswalks/*.tmp
+code/**/*.pyc
+scripts/download_temp/
